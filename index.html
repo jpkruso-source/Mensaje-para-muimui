@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Un Mensaje Bonito</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 2.5rem;
+      border-radius: 20px;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      animation: fadeIn 1.2s ease;
+    }
+    h1 {
+      color: #6b5b95;
+      margin-bottom: 1rem;
+    }
+    p {
+      color: #555;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Muimui hazme click<br><img src="https://media1.tenor.com/m/XpXWABMIkMoAAAAC/pato-baile.gif" alt="Pato bailando" style="width:80px; margin-top:10px;" /></h1>
+
+    <button onclick="mostrarMensaje()" style="
+      margin: 1.5rem 0;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      color: #6b5b95;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    ">
+      Abre el mensaje 💌
+    </button>
+
+    <div id="mensaje" style="display:none; animation: fadeIn 1s ease;">
+      <h2 style="color:#6b5b95;">Para Ti 💖</h2>
+      <p>
+        Aun en la distancia, ya sea a kilometros o tan solo
+        a un par de horas, minutos, en el trabajo o donde
+        llegue a estar, siempre estaras en mis pensamientos
+        a medida que pasa el dia, quiero que vivas en mis 
+        recuerdos como en cada momento de mi dia.
+      </p>
+      <p>
+        Te eligo y decido dia a dia porque tu
+        eres muy importante, amarte parece muy
+        limitado por eso es mas que amarte
+      </p>
+      <footer>
+        Te amo xOxO - Tantan
+      </footer>
+    </div>
+  </div>
+  <script>
+    function mostrarMensaje() {
+      document.getElementById('mensaje').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
+
